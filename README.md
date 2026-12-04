@@ -1,6 +1,6 @@
 # Sayantani Banerjee | Portfolio
 
-Portfolio of **Sayantani Banerjee**: Computer Science student at Anna University, Chennai, working across AI products, research, open source and entrepreneurship.
+Portfolio of **Sayantani**: Computer Science student at Anna University, Chennai, working across AI products, research, open source and entrepreneurship.
 
 A single-page, zero-dependency static site. No build step, no framework, no package manager. One `index.html` file holds the markup, styles and scripts.
 
